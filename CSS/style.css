@@ -1,0 +1,1008 @@
+/*! ===========> Global Classes <=========== */
+* {
+    scroll-behavior: smooth;
+    scroll-padding-top: 52px;
+}
+
+:root {
+    --headers-font: Montserrat-800;
+    --body-font: Poppins-400;
+    --headers-color: #343434;
+    --body-color: #748182;
+    --body-bg: #F7F7F7;
+    --icon-bg: #EEEEEE;
+    --icon-color: #1C1C1C;
+    --white-color: #FFFFFF;
+}
+
+body {
+    background-color: var(--white-color);
+    color: var(--body-color);
+    font-family: var(--body-font);
+}
+
+/*! ===========> Common Styles <=========== */
+h1, h2, h3, h4, h5, h6 {
+    color: var(--headers-color);
+    font-family: var(--headers-font);
+}
+
+a {
+    text-decoration: none;
+}
+
+li {
+    list-style-type: none;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+.section-title {
+    margin-bottom: 80px;
+    h3 {
+        font-family: Montserrat-900;
+        font-size: 40px;
+        line-height: 44px;
+        z-index: 4;
+        &::after {
+            content: "";
+            background-image: url('../Images/dots.png');
+            background-repeat: repeat;
+            width: 100%;
+            height: 30px;
+            position: absolute;
+            left: 0px;
+            bottom: -10px;
+            z-index: -1;
+        }
+    }
+}
+
+/*^ ===========> Navbar Section Start <=========== */
+.navbar {
+    background-color: rgba(0, 0, 0, 0.5);
+    .container-fluid {
+        .navbar-brand {
+            font-family: var(--headers-font);
+            font-size: 18px;
+            letter-spacing: 1px;
+            line-height: 25.7143px;
+        }
+        .navbar-toggler {
+            box-shadow: unset;
+        }
+        .navbar-collapse {
+            margin-inline: -28px;
+            margin-bottom: -16px;
+            .navbar-nav {
+                .nav-link {
+                    color: #111111;
+                    font-size: 13px;
+                    line-height: 20px;
+                    span {
+                        position: relative;
+                        &::after {
+                            content: "";
+                            position: absolute;
+                            width: 0;
+                            height: 1px;
+                            bottom: 0;
+                            left: 0;
+                            background-color: #111111;
+                            transition: all 0.3s ease-in-out 0s;
+                        }
+                    }
+                    &.active span::after {
+                        width: 100%;
+                    }
+                }
+            }
+        
+        }
+    }
+}
+/*^ ===========> Navbar Section End <=========== */
+
+/*? ===========> Header Section Start <=========== */
+.home-section {
+    background-image: linear-gradient(rgba(0,0,0,0.65),rgba(0,0,0,0.65)), url('../Images/header-bg.jpg');
+    background-position: top left;
+    background-size: cover;
+    .container {
+        .home-content {
+            h5 {
+                font-size: 50px;
+                line-height: 55px;
+                margin-bottom: 10px;
+            }
+            h1 {
+                font-family: Montserrat-200;
+                font-size: 30px;
+                line-height: 36px;
+                padding-block: 6px;
+                &::after {
+                    content: "";
+                    font-family: Montserrat-400;
+                    animation-name: typing;
+                    animation-duration: 7s;
+                    animation-iteration-count: infinite;
+                    animation-timing-function: linear;
+                }
+            }
+            .home-social-icons {
+                margin-top: 30px;
+                .home-icon {
+                    width: 35px;
+                    height: 35px;
+                    background-color: rgba(0, 0, 0, 0.3);
+                    font-size: 14px;
+                    line-height: 35px;
+                }
+            }
+        }
+    }
+}
+@keyframes typing {
+    0% {
+        content: " |";
+    }
+    1% {
+        content: " |";
+    }
+    2% {
+        content: " |";
+    }
+    3% {
+        content: " |";
+    }
+    4% {
+        content: " |";
+    }
+    5% {
+        content: " |";
+    }
+    6% {
+        content: " |";
+    }
+    7% {
+        content: " D |";
+    }
+    8% {
+        content: " De |";
+    }
+    9% {
+        content: " Dev |";
+    }
+    10% {
+        content: " Deve |";
+    }
+    11% {
+        content: " Devel |";
+    }
+    12% {
+        content: " Develo |";
+    }
+    13% {
+        content: " Develop |";
+    }
+    14% {
+        content: " Develope |";
+    }
+    15% {
+        content: " Developer |";
+    }
+    16% {
+        content: " Developer |";
+    }
+    17% {
+        content: " Developer |";
+    }
+    18% {
+        content: " Developer |";
+    }
+    19% {
+        content: " Developer |";
+    }
+    20% {
+        content: " Developer |";
+    }
+    21% {
+        content: " Developer |";
+    }
+    22% {
+        content: " Develope |";
+    }
+    23% {
+        content: " Develop |";
+    }
+    24% {
+        content: " Develo |";
+    }
+    25% {
+        content: " Devel |";
+    }
+    26% {
+        content: " Deve |";
+    }
+    27% {
+        content: " Dev |";
+    }
+    28% {
+        content: " De |";
+    }
+    29% {
+        content: " D |";
+    }
+    30% {
+        content: " |";
+    }
+    31% {
+        content: " |";
+    }
+    32% {
+        content: " |";
+    }
+    33% {
+        content: " |";
+    }
+    34% {
+        content: " |";
+    }
+    35% {
+        content: " |";
+    }
+    36% {
+        content: " D |";
+    }
+    37% {
+        content: " De |";
+    }
+    38% {
+        content: " Des |";
+    }
+    39% {
+        content: " Desi |";
+    }
+    40% {
+        content: " Desig |";
+    }
+    41% {
+        content: " Design |";
+    }
+    42% {
+        content: " Designe |";
+    }
+    43% {
+        content: " Designer |";
+    }
+    44% {
+        content: " Designer |";
+    }
+    45% {
+        content: " Designer |";
+    }
+    46% {
+        content: " Designer |";
+    }
+    47% {
+        content: " Designer |";
+    }
+    48% {
+        content: " Designer |";
+    }
+    49% {
+        content: " Designer |";
+    }
+    50% {
+        content: " Designe |";
+    }
+    51% {
+        content: " Design |";
+    }
+    52% {
+        content: " Desig |";
+    }
+    53% {
+        content: " Desi |";
+    }
+    54% {
+        content: " Des |";
+    }
+    55% {
+        content: " De |";
+    }
+    56% {
+        content: " D |";
+    }
+    57% {
+        content: " |";
+    }
+    58% {
+        content: " |";
+    }
+    59% {
+        content: " |";
+    }
+    60% {
+        content: " |";
+    }
+    61% {
+        content: " |";
+    }
+    62% {
+        content: " |";
+    }
+    63% {
+        content: " |";
+    }
+    64% {
+        content: " L |";
+    }
+    65% {
+        content: " La |";
+    }
+    66% {
+        content: " Lar |";
+    }
+    67% {
+        content: " Larr |";
+    }
+    68% {
+        content: " Larry |";
+    }
+    69% {
+        content: " Larry  |";
+    }
+    70% {
+        content: " Larry D |";
+    }
+    71% {
+        content: " Larry Da |";
+    }
+    72% {
+        content: " Larry Dan |";
+    }
+    73% {
+        content: " Larry Dani |";
+    }
+    74% {
+        content: " Larry Danie |";
+    }
+    75% {
+        content: " Larry Daniel |";
+    }
+    76% {
+        content: " Larry Daniels |";
+    }
+    77% {
+        content: " Larry Daniels |";
+    }
+    78% {
+        content: " Larry Daniels |";
+    }
+    79% {
+        content: " Larry Daniels |";
+    }
+    80% {
+        content: " Larry Daniels |";
+    }
+    81% {
+        content: " Larry Daniels |";
+    }
+    82% {
+        content: " Larry Daniels |";
+    }
+    83% {
+        content: " Larry Daniel |";
+    }
+    84% {
+        content: " Larry Danie |";
+    }
+    85% {
+        content: " Larry Dani |";
+    }
+    86% {
+        content: " Larry Dan |";
+    }
+    87% {
+        content: " Larry Da |";
+    }
+    88% {
+        content: " Larry D |";
+    }
+    89% {
+        content: " Larry |";
+    }
+    90% {
+        content: " Larr |";
+    }
+    91% {
+        content: " Lar |";
+    }
+    92% {
+        content: " La |";
+    }
+    93% {
+        content: " L |";
+    }
+    94% {
+        content: " |";
+    }
+    95% {
+        content: " |";
+    }
+    96% {
+        content: " |";
+    }
+    97% {
+        content: " |";
+    }
+    98% {
+        content: " |";
+    }
+    99% {
+        content: " |";
+    }
+    100% {
+        content: " |";
+    }
+}
+/*? ===========> Header Section End <=========== */
+
+/*^ ===========> About Section Start <=========== */
+.about-section {
+    padding-block: 100px;
+    .container-fluid {
+        .about-image {
+            padding-left: 30px;
+            margin-bottom: 30px;
+            position: relative;
+            &::after {
+                content: "";
+                background-image: url('../Images/dots.png');
+                background-repeat: repeat;
+                width: 80%;
+                height: 80%;
+                position: absolute;
+                left: 0px;
+                bottom: -31px;
+                z-index: -2;
+            }
+        }
+        .about-content {
+            .about-title {
+                font-size: 30px;
+                line-height: 33px;
+                margin-bottom: 5px;
+            }
+            .about-subtitle {
+                color: #999999;
+                font-size: 14px;
+                line-height: 20px;
+                letter-spacing: 2px;
+                margin-bottom: 20px;
+            }
+            p {
+                font-size: 15px;
+                line-height: 24px;
+                span {
+                    font-family: Poppins-700;
+                }
+            }
+            .about-progress {
+                margin-top: 30px;
+                .progress {
+                    height: 24.3px;
+                    margin-bottom: 30px;
+                    background: var(--body-bg);
+                    box-shadow: 0px 2px 7px rgba(0, 0, 0, 0.15) inset;
+                    .progress-bar {
+                        background-color: var(--icon-color);
+                        padding: 5px 10px;
+                        border-radius: 5px;
+                        animation-name: animateBar;
+                        animation-iteration-count: 1;
+                        animation-timing-function: ease-in;
+                        animation-duration: 1.0s;
+                        .progress-title {
+                            h6 {
+                                font-family: Montserrat-500;
+                                font-size: 13px;
+                                line-height: 14.3px;
+                            }
+                        }
+                    }
+                }
+            }
+            .about-buttons {
+                margin-top: 20px;
+                .about-btn-1 {
+                    background-color: var(--icon-color);
+                    padding: 10px 30px;
+                    font-size: 13px;
+                    line-height: 18.5714px;
+                    transition: all 0.5s;
+                    &:hover {
+                        background-color: var(--white-color);
+                        color: var(--headers-color);
+                    }
+                }
+                .about-btn-2 {
+                    color: var(--headers-color);
+                    padding: 10px 30px;
+                    font-size: 13px;
+                    line-height: 18.5714px;
+                    transition: all 0.5s;
+                    &:hover {
+                        background-color: var(--icon-color);
+                        color: white;
+                    }
+                }
+            }
+        }
+    }
+}
+@keyframes animateBar {
+    0% {
+        transform: translateX(-100%);
+    }
+    100% {
+        transform: translateX(0);
+    }
+}
+/*^ ===========> About Section End <=========== */
+
+/*? ===========> Services Section Start <=========== */
+.services-section {
+    background-color: var(--body-bg);
+    padding-block: 100px 70px;
+    .container-fluid {
+        .row {
+            margin-inline: -12px;
+            .services-card {
+                background-color: var(--white-color);
+                padding: 50px 20px;
+                box-shadow: 0px 10px 30px -8px rgba(0, 0, 0, 0.1);
+                margin-bottom: 30px;
+                border-radius: 5px;
+                .services-icon {
+                    width: 70px;
+                    height: 70px;
+                    margin-bottom: 20px;
+                    background-color: var(--icon-bg);
+                    color: var(--icon-color);
+                    font-size: 30px;
+                    line-height: 70px;
+                    transition: all 0.5s;
+                }
+                &:hover .services-icon {
+                    background-color: var(--icon-color);
+                    color: var(--icon-bg);
+                }
+                h6 {
+                    font-size: 18px;
+                    line-height: 19.8px;
+                    margin-bottom: 15px;
+
+                }
+                p {
+                    font-size: 14px;
+                    line-height: 22.4px;
+                    word-spacing: 2px;
+                }
+            }
+        }
+    }
+}
+/*? ===========> Services Section End <=========== */
+
+/*^ ===========> Works Section Start <=========== */
+.works-section {
+    padding-block: 100px;
+    .container-fluid {
+        .nav-pills {
+            margin-bottom: 50px;
+            .nav-item {
+                .nav-link {
+                    color: #222222;
+                    font-family: Poppins-700;
+                    position: relative;
+                    &::after {
+                        content: "";
+                        position: absolute;
+                        width: 0;
+                        height: 1px;
+                        bottom: 0;
+                        left: 0;
+                        background-color: #222222;
+                        transition: all 0.3s ease-in-out 0s;
+                    }
+                    &.active::after {
+                        width: 100%;
+                    }
+                }
+            }
+        }
+        .tab-content {
+            .tab-pane {
+                .works-inner {
+                    .works-image {
+                        position: relative;
+                        .overlay-img {
+                            position: absolute;
+                            inset: 5px;
+                            background: rgba(255, 255, 255, 0.95);
+                            opacity: 0;
+                            transition: all 0.5s;
+                            z-index: 2;
+                            transform: translateY(10px);
+                            .overlay-content {
+                                h6 {
+                                    font-family: Montserrat-700;
+                                    color: var(--headers-color);
+                                    font-size: 12px;
+                                    line-height: 13.2px;
+                                    letter-spacing: 2px;
+                                    margin-bottom: 15px;
+                                    transform: translateY(-15px);
+                                    transition: all 0.5s;
+                                }
+                                .overlay-icons {
+                                    transform: translateY(10px);
+                                    transition: all 0.5s;
+                                    span {
+                                        width: 30px;
+                                        height: 30px;
+                                        background-color: #111;
+                                        cursor: pointer;
+                                        transition: all 0.5s;
+                                        a {
+                                            color: #eee;
+                                            font-size: 14px;
+                                            line-height: 28px;
+                                            transition: all 0.5s;
+                                        }
+                                        &:hover {
+                                            border: 1px solid #111;
+                                            background-color: #eee;
+                                        }
+                                        &:hover a {
+                                            color: #111;
+                                        }
+                                    }
+                                }
+                            }
+                        }
+                        &:hover .overlay-img {
+                            opacity: 1;
+                            transform: translateY(0px);
+                            .overlay-content h6,
+                            .overlay-content .overlay-icons {
+                                transform: translateY(0px);
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+}
+/*^ ===========> Works Section End <=========== */
+
+/*? ===========> Clients Section Start <=========== */
+.clients-section {
+    background-color: var(--body-bg);
+    padding-block: 100px;
+    .container-fluid {
+        .carousel {
+            .carousel-inner {
+                .carousel-item {
+                    .carousel-item-content {
+                        img {
+                            width: 90px;
+                            height: 90px;
+                            margin-bottom: 15px;
+                        }
+                        p {
+                            max-width: 945px;
+                            color: var(--body-color);
+                            font-size: 15px;
+                            line-height: 24px;
+                            word-spacing: 2px;
+                        }
+                        h6 {
+                            font-family: Montserrat-600;
+                            color: var(--headers-color);
+                            font-size: 16px;
+                            line-height: 17.6px;
+                            margin-block: 30px 5px;
+                        }
+                        span {
+                            font-family: Poppins-600;
+                            color: #888888;
+                            font-size: 12px;
+                            line-height: 17.1429px;
+                            margin-bottom: 30px;
+                        }
+                    }
+                }
+            }
+            .carousel-indicators button {
+                width: 10px;
+                height: 10px;
+                margin: 5px 7px;
+                background-color: #d6d6d6;
+                &:hover {
+                    background-color: #869791;
+                }
+                &.active {
+                    background-color: #869791;
+                }
+            }
+        }
+    }
+}
+/*? ===========> Clients Section End <=========== */
+
+/*^ ===========> Counter Section Start <=========== */
+.counter-section {
+    padding-block: 100px;
+    .container {
+        .counter-content {
+            i {
+                color: var(--headers-color);
+                font-size: 30px;
+                line-height: 30px;
+                margin-bottom: 15px;
+            }
+            h3 {
+                font-family: Montserrat-900;
+                color: var(--headers-color);
+                font-size: 30px;
+                line-height: 33px;
+                margin-bottom: 15px;
+            }
+            p {
+                font-family: Poppins-600;
+                color: var(--body-color);
+                font-size: 15px;
+                line-height: 24px;
+                margin-bottom: 30px;
+            }
+        }
+    }
+}
+/*^ ===========> Counter Section End <=========== */
+
+/*? ===========> Team Section Start <=========== */
+.team-section {
+    background-color: var(--body-bg);
+    padding-block: 100px;
+    .container-fluid {
+        .card {
+            background-color: rgba(52, 52, 52, .8);
+            margin-bottom: 5px;
+            border-top-right-radius: unset;
+            border-top-left-radius: unset;
+            .team-card-img {
+                position: relative;
+                img {
+                    border-radius: unset;
+                    transition: all 0.7s;
+                }
+                &:hover img {
+                    scale: 1.2;
+                }
+                .team-overlay {
+                    background-color: rgba(255, 255, 255, 0.95);
+                    position: absolute;
+                    text-align: center;
+                    inset: 5px;
+                    opacity: 0;
+                    transition: all 0.7s;
+                    .team-icons {
+                        transform: rotateY(180deg);
+                        transition: all 0.5s;
+                        span {
+                            width: 40px;
+                            height: 40px;
+                            background-color: #111;
+                            cursor: pointer;
+                            transition: all 0.5s;
+                            a {
+                                color: #eee;
+                                font-size: 20px;
+                                line-height: 40px;
+                                transition: all 0.5s;
+                            }
+                            &:hover {
+                                border: 1px solid #111;
+                                background-color: #eee;
+                            }
+                            &:hover a {
+                                color: #111;
+                            }
+                        }
+                    }
+                }
+            }
+            &:hover .team-card-img .team-overlay {
+                opacity: 1;
+                transform: rotateY(180deg);
+            }
+            .card-body {
+                padding: 25px;
+                h4 {
+                    font-family: Montserrat-500;
+                    font-size: 25px;
+                    line-height: 27.5px;
+                    margin-bottom: 5px;
+                }
+                h5 {
+                    font-family: Montserrat-700;
+                    font-size: 20px;
+                    line-height: 22px;
+                }
+            }
+        }
+    }
+}
+/*? ===========> Team Section End <=========== */
+
+/*^ ===========> Contact Section Start <=========== */
+.contact-section {
+    padding-block: 100px;
+    .container-fluid {
+        .contact-info {
+            margin: 50px;
+            .info-card {
+                margin-bottom: 30px;
+                span {
+                    width: 60px;
+                    height: 60px;
+                    background-color: var(--icon-bg);
+                    color: var(--icon-color);
+                    font-size: 25px;
+                    line-height: 25px;
+                    margin-bottom: 15px;
+                    transition: all 0.5s;
+                    &:hover {
+                        background-color: var(--icon-color);
+                        color: var(--icon-bg);
+                    }
+                }
+                h6 {
+                    font-family: Montserrat-700;
+                    font-size: 16px;
+                    line-height: 17.6px;
+                    margin-bottom: 10px;
+                }
+                p {
+                    font-size: 15px;
+                    line-height: 24px;
+                }
+            }
+        }
+        form {
+            input {
+                border: 0;
+                border-radius: 5px;
+                padding: 10px;
+                background: #f4f4f4;
+                margin-bottom: 15px;
+                box-shadow: unset;
+                &::placeholder {
+                    color: var(--body-color);
+                    font-size: 14px;
+                }
+            }
+            textarea {
+                max-height: 160px;
+                max-width: 100%;
+                border: 0;
+                border-radius: 5px;
+                padding: 10px;
+                background: #f4f4f4;
+                margin-bottom: 15px;
+                box-shadow: unset;
+                &::placeholder {
+                    color: var(--body-color);
+                    font-size: 14px;
+                }
+            }
+            button {
+                background-color: var(--icon-color);
+                padding: 10px 40px;
+                font-size: 13px;
+                line-height: 18.5714px;
+                transition: all 0.5s;
+                &:hover {
+                    background-color: var(--white-color);
+                    color: var(--headers-color);
+                }
+            }
+        }
+    }
+}
+/*^ ===========> Contact Section End <=========== */
+
+/*? ===========> Footer Section Start <=========== */
+.footer-section {
+    background-color: var(--icon-color);
+    padding: 30px;
+    .container {
+        p {
+            font-size: 13px;
+            line-height: 20.8px;
+            word-spacing: 2px;
+        }
+    }
+}
+/*? ===========> Footer Section End <=========== */
+
+/*! ===========> Fonts <=========== */
+/*& ===========> Montserrat <=========== */
+@font-face {
+    font-family: Montserrat-200;
+    src: url(../webfonts/Montserrat-ExtraLight.ttf) format('ttf'),
+        url(../webfonts/Montserrat-ExtraLight.woff2) format('woff2');
+}
+
+@font-face {
+    font-family: Montserrat-400;
+    src: url(../webfonts/Montserrat-Regular.ttf) format('ttf'),
+        url(../webfonts/Montserrat-Regular.woff2) format('woff2');
+}
+
+@font-face {
+    font-family: Montserrat-500;
+    src: url(../webfonts/Montserrat-Medium.ttf) format('ttf'),
+        url(../webfonts/Montserrat-Medium.woff2) format('woff2');
+}
+
+@font-face {
+    font-family: Montserrat-600;
+    src: url(../webfonts/Montserrat-SemiBold.ttf) format('ttf'),
+        url(../webfonts/Montserrat-SemiBold.woff2) format('woff2');
+}
+
+@font-face {
+    font-family: Montserrat-700;
+    src: url(../webfonts/Montserrat-Bold.ttf) format('ttf'),
+        url(../webfonts/Montserrat-Bold.woff2) format('woff2');
+}
+
+@font-face {
+    font-family: Montserrat-800;
+    src: url(../webfonts/Montserrat-ExtraBold.ttf) format('ttf'),
+        url(../webfonts/Montserrat-ExtraBold.woff2) format('woff2');
+}
+
+@font-face {
+    font-family: Montserrat-900;
+    src: url(../webfonts/Montserrat-Black.ttf) format('ttf'),
+        url(../webfonts/Montserrat-Black.woff2) format('woff2');
+}
+
+/*& ===========> Poppins <=========== */
+@font-face {
+    font-family: Poppins-400;
+    src: url(../webfonts/Poppins-Regular.ttf) format('ttf'),
+        url(../webfonts/Poppins-Regular.woff2) format('woff2');
+}
+
+@font-face {
+    font-family: Poppins-600;
+    src: url(../webfonts/Poppins-SemiBold.ttf) format('ttf'),
+        url(../webfonts/Poppins-SemiBold.woff2) format('woff2');
+}
+
+@font-face {
+    font-family: Poppins-700;
+    src: url(../webfonts/Poppins-Bold.ttf) format('ttf'),
+        url(../webfonts/Poppins-Bold.woff2) format('woff2');
+}
+

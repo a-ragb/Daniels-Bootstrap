@@ -1,0 +1,110 @@
+:root {
+    --headers-font: Montserrat-800;
+    --body-font: Poppins-400;
+    --headers-color: #343434;
+    --body-color: #748182;
+    --body-bg: #F7F7F7;
+    --icon-bg: #EEEEEE;
+    --icon-color: #1C1C1C;
+    --white-color: #FFFFFF;
+}
+
+@media screen and (min-width: 768px) and (max-width: 991px) {
+    /*^ ===========> Navbar Section Start <=========== */
+    .navbar {
+        .container-fluid {
+            .navbar-collapse {
+                .navbar-nav {
+                    .nav-link {
+                        color: var(--white-color);
+                        span {
+                            &::after {
+                                height: 1.5px;
+                                bottom: -1px;
+                                background-color: var(--white-color);
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+    .bg-white {
+        --bs-bg-opacity: 0;
+    }
+    /*^ ===========> Navbar Section End <=========== */
+    /*? ===========> Header Section Start <=========== */
+    .home-section {
+        .container {
+            .home-content {
+                h1 {
+                    font-size: 44px;
+                    line-height: 52.8px;
+                    padding-block: 8.8px;
+                }
+            }
+            .home-social-icons {
+                .home-icon {
+                    line-height: 20px;
+                }
+            }
+        }
+    }
+    /*? ===========> Header Section End <=========== */
+    /*^ ===========> About Section Start <=========== */
+    .about-section {
+        .container-fluid {
+            .about-image {
+                &::after {
+                    left: 40px;
+                    bottom: -31px;
+                }
+            }
+        }
+    }
+}
+
+@media screen and (min-width: 992px) {
+    /*^ ===========> Navbar Section Start <=========== */
+    .navbar {
+        .container-lg {
+            .navbar-collapse {
+                .navbar-nav {
+                    .nav-link {
+                        color: var(--white-color);
+                        font-size: 14px;
+                        span {
+                            &::after {
+                                height: 1.5px;
+                                bottom: -1px;
+                                background-color: var(--white-color);
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+    .bg-white {
+        --bs-bg-opacity: 0;
+    }
+    /*^ ===========> Navbar Section End <=========== */
+    /*? ===========> Header Section Start <=========== */
+    .home-section {
+        .container {
+            .home-content {
+                h1 {
+                    font-size: 44px;
+                    line-height: 52.8px;
+                    padding-block: 8.8px;
+                }
+            }
+            .home-social-icons {
+                .home-icon {
+                    line-height: 20px;
+                }
+            }
+        }
+    }
+    /*? ===========> Header Section End <=========== */
+}
